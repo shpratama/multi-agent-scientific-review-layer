@@ -87,5 +87,4 @@ command, which hosts it has actually been run on and which it has not
 `git pull` on any device/clone. Framework changes (protocol edits, new
 templates, vendor-policy updates) come through normally; local project
 data is gitignored and untouched by a pull. To contribute a framework
-improvement back, open a PR the normal way — this repo is private, not
-public.
+improvement back, open a PR the normal way.
