@@ -991,9 +991,9 @@ and do not add a `PROJECTS.md` row unless one of these is true**:
 Reading `PROTOCOL.md`/`SKILL.md`, or this skill being invoked/considered for
 a turn, does **not** by itself warrant initialization. A project with no
 scientific claims ever gets no entry, ever — that's the correct, permanent
-outcome for it, not a gap to fill in. `D:\System Scripts` (the project this
+outcome for it, not a gap to fill in. The tooling project at `<project_root>` (the project this
 framework was originally built from) is the running example: it has no
-`projects/D--System-Scripts/` entry and should not get one unless someone
+`projects/<its project_key>/` entry and should not get one unless someone
 starts making a scientific claim about it, which is not expected.
 
 ## 17. Continuing investigations
@@ -1116,7 +1116,7 @@ file.
 
 ## 19. `PROJECTS.md`
 
-A flat index at `D:\System Scripts\Multi-Agent Scientific Review Layer\PROJECTS.md`: one row per known
+A flat index at `<repo>\PROJECTS.md`: one row per known
 project — project root path, `project_key`, whether a retrospective audit has
 been done, last-touched date, current mode. Update it whenever a
 `projects/<project_key>/` directory is created or its STATE.md changes mode.
@@ -1126,7 +1126,7 @@ instead of a filesystem guess.
 ## 20. File layout
 
 ```
-D:\System Scripts\Multi-Agent Scientific Review Layer\
+<repo>\
 ├── PROTOCOL.md              (this file)
 ├── SELF_REVIEW.md           (Phase E adversarial self-review)
 ├── SELF_REVIEW_PHASE_F.md   (Phase F 15-point adversarial self-review)

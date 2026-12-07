@@ -21,10 +21,10 @@
 > findings only.
 >
 > Read these files directly, in full, before responding:
-> - D:\System Scripts\Multi-Agent Scientific Review Layer\PROTOCOL.md
-> - D:\System Scripts\Multi-Agent Scientific Review Layer\config.json
-> - D:\System Scripts\Multi-Agent Scientific Review Layer\SELF_REVIEW.md
-> - D:\System Scripts\Multi-Agent Scientific Review Layer\SELF_REVIEW_PHASE_F.md
+> - <repo>\PROTOCOL.md
+> - <repo>\config.json
+> - <repo>\SELF_REVIEW.md
+> - <repo>\SELF_REVIEW_PHASE_F.md
 >
 > This is a persistent, multi-role review framework meant to give
 > independent, adversarial review of scientific/technical claims before
